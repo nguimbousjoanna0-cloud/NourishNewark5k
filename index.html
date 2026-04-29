@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Join us for the Nourish Newark 5K on May 24, 2026. Run through Newark from Central Ave to Clinton Ave, 9:30–11AM. Register for $10."/>
+<title>Nourish Newark 5K — Register Now</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--forest:#1a3a2a;--sage:#4a7c59;--mint:#a8d5b5;--cream:#faf6ee;--warm:#f2e8d5;--gold:#c8a96e;--dark:#0f1f17;--text:#2c3e30}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);min-height:100vh;overflow-x:hidden}
+.hero{background:var(--forest);position:relative;overflow:hidden;padding:70px 24px 60px;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(74,124,89,0.45) 0%,transparent 70%);pointer-events:none}
+.badge{display:inline-block;background:var(--gold);color:var(--dark);font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;padding:6px 16px;border-radius:100px;margin-bottom:20px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.6rem,8vw,4.8rem);font-weight:900;color:#fff;line-height:1.08}
+.hero h1 span{color:var(--mint)}
+.hero-sub{color:rgba(255,255,255,0.65);font-size:1rem;font-weight:300;margin-top:14px}
+.hero-meta{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-top:28px}
+.meta-item{display:flex;align-items:center;gap:7px;color:var(--mint);font-size:0.88rem;font-weight:500}
+.scroll-cta{margin-top:36px}
+.scroll-cta a{display:inline-block;background:var(--gold);color:var(--dark);font-weight:600;font-size:0.95rem;padding:14px 36px;border-radius:100px;text-decoration:none;box-shadow:0 4px 20px rgba(200,169,110,0.4)}
+.deadline-bar{background:var(--warm);border-bottom:1.5px solid #e0d4bc;text-align:center;padding:12px 20px;font-size:0.88rem;color:var(--text)}
+.deadline-bar strong{color:var(--forest)}
+.main{max-width:680px;margin:0 auto;padding:48px 20px 80px}
+.section-label{font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--sage);margin-bottom:8px}
+.section-title{font-family:'Playfair Display',serif;font-size:1.65rem;font-weight:700;color:var(--forest);margin-bottom:22px}
+.divider{border:none;border-top:1.5px solid #e4ede8;margin:44px 0}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-grid .full{grid-column:1/-1}
+.field{display:flex;flex-direction:column;gap:5px}
+.field label{font-size:0.78rem;font-weight:600;letter-spacing:0.5px;color:var(--forest);text-transform:uppercase}
+.field input{border:1.5px solid #d4e0d8;border-radius:10px;padding:12px 14px;font-family:'DM Sans',sans-serif;font-size:0.95rem;color:var(--text);background:#fff;outline:none;transition:border-color 0.2s}
+.field input:focus{border-color:var(--sage);box-shadow:0 0 0 3px rgba(74,124,89,0.12)}
+.field input.error{border-color:#e05c5c}
+.fee-note{background:var(--warm);border-left:3px solid var(--gold);border-radius:8px;padding:12px 16px;font-size:0.87rem;color:#6b5b3a;margin:16px 0;line-height:1.5}
+.submit-btn{width:100%;background:var(--forest);color:#fff;border:none;border-radius:12px;padding:15px;font-family:'DM Sans',sans-serif;font-size:1rem;font-weight:600;cursor:pointer;margin-top:18px}
+.submit-btn:hover:not(:disabled){background:var(--sage)}
+.submit-btn:disabled{opacity:0.7;cursor:default}
+.success-msg{display:none;background:#eaf5ee;border:1.5px solid var(--mint);border-radius:12px;padding:18px 20px;text-align:center;color:var(--forest);font-weight:500;margin-top:18px;line-height:1.6}
+.payment-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.pay-card{background:#fff;border:1.5px solid #e0ebe4;border-radius:16px;padding:20px 16px;text-align:center}
+.pay-logo{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;font-size:22px}
+.pay-name{font-weight:700;font-size:0.95rem;color:var(--forest);margin-bottom:4px}
+.pay-handle{font-size:0.82rem;color:var(--sage);font-weight:600;word-break:break-all;line-height:1.4}
+.pay-note{font-size:0.74rem;color:#999;margin-top:5px}
+.pay-pending{font-size:0.78rem;color:#c8a96e;font-style:italic;margin-top:4px}
+.cashapp .pay-logo{background:#e8f8ec}
+.zelle .pay-logo{background:#ede8f8}
+.paypal .pay-logo{background:#e8f2fb}
+.route-strip{display:flex;align-items:center;gap:6px;overflow-x:auto;padding:4px 0 8px}
+.route-stop{flex:1;min-width:70px;background:#fff;border:1.5px solid #e0ebe4;border-radius:10px;padding:10px 8px;text-align:center}
+.route-stop.start{background:var(--sage);border-color:var(--sage)}
+.route-stop.finish{background:var(--forest);border-color:var(--forest)}
+.route-stop .st-name{font-weight:700;font-size:0.75rem;color:var(--forest)}
+.route-stop.start .st-name,.route-stop.finish .st-name{color:#fff}
+.route-stop .st-sub{font-size:0.65rem;color:#999;margin-top:2px}
+.route-stop.start .st-sub,.route-stop.finish .st-sub{color:var(--mint)}
+.route-arrow{color:var(--gold);font-weight:700;font-size:1rem;flex-shrink:0}
+.station-list{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.station{display:flex;gap:14px;background:#fff;border:1.5px solid #e4ede8;border-radius:14px;padding:16px;align-items:flex-start}
+.station.start-s{background:var(--sage);border-color:var(--sage)}
+.station.finish-s{background:var(--forest);border-color:var(--forest)}
+.station-num{width:34px;height:34px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.95rem;color:var(--dark);flex-shrink:0}
+.station-info{flex:1}
+.station-label{font-weight:700;font-size:0.9rem;color:var(--forest)}
+.station.start-s .station-label,.station.finish-s .station-label{color:#fff}
+.station-venue{font-weight:600;font-size:0.88rem;color:var(--sage);margin-top:1px}
+.station.start-s .station-venue,.station.finish-s .station-venue{color:var(--mint)}
+.station-addr{font-size:0.8rem;color:#888;margin-top:2px}
+.station.start-s .station-addr,.station.finish-s .station-addr{color:rgba(255,255,255,0.6)}
+.station-time{font-size:0.8rem;color:var(--text);margin-top:3px}
+.station.start-s .station-time,.station.finish-s .station-time{color:rgba(255,255,255,0.8)}
+#qr-section{text-align:center}
+.qr-wrap{display:inline-block;background:#fff;border:2px solid #d4e0d8;border-radius:20px;padding:22px;box-shadow:0 4px 20px rgba(26,58,42,0.08)}
+.qr-caption{font-size:0.8rem;color:#888;margin-top:12px;font-style:italic}
+@media(max-width:500px){.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:1}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="badge">Aquaphit Waterbar &amp; Gym Presents</div>
+  <h1>Nourish<br/><span>Newark 5K</span></h1>
+  <p class="hero-sub">Run. Refuel. Reconnect.</p>
+  <div class="hero-meta">
+    <div class="meta-item">&#128197; Saturday, May 24, 2026</div>
+    <div class="meta-item">&#9200; 9:30 AM &#8211; 11:00 AM</div>
+    <div class="meta-item">&#128205; Newark, NJ</div>
+  </div>
+  <div class="scroll-cta"><a href="#registration">Register Now &#8212; $10</a></div>
+</div>
+<div class="deadline-bar">&#9200; <strong>Registration closes May 20, 2026</strong> &nbsp;&middot;&nbsp; $10 entry fee &nbsp;&middot;&nbsp; Limited spots available</div>
+<div class="main">
+  <section id="registration">
+    <div class="section-label">Step 1</div>
+    <div class="section-title">Register for the Race</div>
+    <div class="form-grid">
+      <div class="field"><label>First Name</label><input type="text" id="firstName" placeholder="First name"/></div>
+      <div class="field"><label>Last Name</label><input type="text" id="lastName" placeholder="Last name"/></div>
+      <div class="field full"><label>Email Address</label><input type="email" id="email" placeholder="your@email.com"/></div>
+      <div class="field full"><label>Phone Number</label><input type="tel" id="phone" placeholder="(973) 000-0000"/></div>
+      <div class="field full"><label>Emergency Contact Name</label><input type="text" id="ecName" placeholder="Contact's full name"/></div>
+      <div class="field full"><label>Emergency Contact Phone</label><input type="tel" id="ecPhone" placeholder="(973) 000-0000"/></div>
+    </div>
+    <div class="fee-note">&#128179; Registration fee: <strong>$10</strong> &#8212; after submitting this form, complete your payment in Step 2 below. Include your full name in the note.</div>
+    <button class="submit-btn" id="submitBtn" onclick="handleSubmit()">Submit Registration &#8594;</button>
+    <div class="success-msg" id="successMsg">&#10003; You're registered! Scroll down to complete your <strong>$10 payment</strong> and your spot is confirmed. See you on May 24th!</div>
+  </section>
+  <hr class="divider"/>
+  <section id="payment">
+    <div class="section-label">Step 2</div>
+    <div class="section-title">Complete Your $10 Payment</div>
+    <p style="color:#666;margin-bottom:20px;font-size:0.93rem;">Send exactly <strong>$10</strong> to any option below. Include your full name in the note so we can confirm your spot.</p>
+    <div class="payment-cards">
+      <div class="pay-card cashapp"><div class="pay-logo">&#128154;</div><div class="pay-name">CashApp</div><div class="pay-handle">$NourishNewark5K</div><div class="pay-note">Include your full name in the note</div></div>
+      <div class="pay-card zelle"><div class="pay-logo">&#128156;</div><div class="pay-name">Zelle</div><div class="pay-handle">Blueberryvegancafe@gmail.com</div><div class="pay-note">Include your full name in the note</div></div>
+      <div class="pay-card paypal"><div class="pay-logo">&#128153;</div><div class="pay-name">PayPal</div><div class="pay-handle">Blueberryvegancafe@gmail.com</div><div class="pay-note">Include your full name in the note</div></div>
+    </div>
+  </section>
+  <hr class="divider"/>
+  <section>
+    <div class="section-label">The Course</div>
+    <div class="section-title">Race Route</div>
+    <div class="route-strip">
+      <div class="route-stop start"><div class="st-name">Central Ave</div><div class="st-sub">Start 9:30AM</div></div>
+      <div class="route-arrow">&#8594;</div>
+      <div class="route-stop"><div class="st-name">Market St</div><div class="st-sub">Head east</div></div>
+      <div class="route-arrow">&#8594;</div>
+      <div class="route-stop"><div class="st-name">Broad St</div><div class="st-sub">Stretch stop</div></div>
+      <div class="route-arrow">&#8594;</div>
+      <div class="route-stop"><div class="st-name">William St</div><div class="st-sub">Continue</div></div>
+      <div class="route-arrow">&#8594;</div>
+      <div class="route-stop"><div class="st-name">Springfield</div><div class="st-sub">Pass through</div></div>
+      <div class="route-arrow">&#8594;</div>
+      <div class="route-stop"><div class="st-name">Bergen St</div><div class="st-sub">Turn here</div></div>
+      <div class="route-arrow">&#8594;</div>
+      <div class="route-stop finish"><div class="st-name">Clinton Ave</div><div class="st-sub">Finish 11AM</div></div>
+    </div>
+    <div class="station-list">
+      <div class="station start-s"><div class="station-num">1</div><div class="station-info"><div class="station-label">Station 1 &#8212; Start</div><div class="station-venue">Blueberry Cafe + Aquaphit</div><div class="station-addr">545 Central Avenue</div><div class="station-time">9:30 AM &#8212; Opening remarks &amp; warm-up</div></div></div>
+      <div class="station"><div class="station-num">2</div><div class="station-info"><div class="station-label">Station 2 &#8212; Stretch</div><div class="station-venue">AGame + Aquaphit</div><div class="station-addr">Source of Knowledge, Broad St</div><div class="station-time">~9:45 AM &#8212; Stretching &amp; safety briefing</div></div></div>
+      <div class="station"><div class="station-num">3</div><div class="station-info"><div class="station-label">Station 3 &#8212; Hydration</div><div class="station-venue">Zucchini Bar</div><div class="station-addr">Zukor Park, Newark, NJ</div><div class="station-time">~10:15 AM &#8212; Hydration &amp; nutrition stop</div></div></div>
+      <div class="station"><div class="station-num">4</div><div class="station-info"><div class="station-label">Station 4 &#8212; Rest Stop</div><div class="station-venue">Upload Series</div><div class="station-addr">Clinton Ave (by the fire station)</div><div class="station-time">~10:35 AM &#8212; Rest &amp; refuel checkpoint</div></div></div>
+      <div class="station finish-s"><div class="station-num">5</div><div class="station-info"><div class="station-label">Finish Line</div><div class="station-venue">Plants &amp; Poets</div><div class="station-addr">Clinton Avenue</div><div class="station-time">11:00 AM &#8212; Winner recognition &amp; celebration</div></div></div>
+    </div>
+  </section>
+  <hr class="divider"/>
+  <section id="qr-section">
+    <div class="section-label">Share This Page</div>
+    <div class="section-title" style="text-align:center">Scan to Register</div>
+    <p style="color:#888;margin-bottom:20px;font-size:0.88rem;text-align:center">Share on flyers, Instagram, or in person.</p>
+    <div class="qr-wrap"><div id="qrcode"></div><p class="qr-caption">Scan with your phone camera to open this page</p></div>
+  </section>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+try{new QRCode(document.getElementById("qrcode"),{text:window.location.href,width:200,height:200,colorDark:"#1a3a2a",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.H})}catch(e){document.getElementById("qrcode").innerHTML='<p style="color:#888;padding:20px;font-size:0.8rem">QR code will appear when page is live online.</p>'}
+function handleSubmit(){var fields=['firstName','lastName','email','phone','ecName','ecPhone'];var valid=true;for(var i=0;i<fields.length;i++){var el=document.getElementById(fields[i]);if(!el.value.trim()){el.classList.add('error');valid=false;}else{el.classList.remove('error');}}if(!valid){alert('Please fill in all fields before submitting.');return;}var btn=document.getElementById('submitBtn');btn.disabled=true;btn.textContent='Submitted!';btn.style.background='#4a7c59';document.getElementById('successMsg').style.display='block';setTimeout(function(){document.getElementById('payment').scrollIntoView({behavior:'smooth'});},900);}
+</script>
+</body>
+</html>
